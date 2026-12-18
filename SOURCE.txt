@@ -1,0 +1,8 @@
+DEE-50+ — D-50+ VST2 for Akai MPC / Force
+
+Source code, issues and updates:
+https://github.com/intelliriffer/DEE50-Plus-Public
+
+Brought to you by: MockbaMod Devs.
+
+License: GNU GPL version 3 (see LICENSE in this folder).

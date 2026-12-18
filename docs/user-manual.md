@@ -9,6 +9,10 @@ It is a **player, not a full editor**: the deep D-50 parameters are not edited
 on the device. You browse and play patches, and use the performance controls
 and macros provided on the Play page.
 
+Source code and updates: https://github.com/intelliriffer/DEE50-Plus-Public
+
+*Brought to you by: MockbaMod Devs.*
+
 ---
 
 ## 1. The Content folder

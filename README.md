@@ -5,6 +5,8 @@
 GPLv3 source distribution for the **DEE-50+** D-50 patch-player VST2 plugin.
 It builds ARMv7 and AArch64 plugin packages for MPC OS 3.x / Akai Force.
 
+Source code and issue tracker: https://github.com/intelliriffer/DEE50-Plus-Public
+
 ## User Manual
 
 DEE-50+ is a D-50 patch player for Akai MPC and Force (MPC 3.x, external
@@ -15,6 +17,10 @@ favorite-bank exporter.
 It is a **player, not a full editor**: the deep D-50 parameters are not edited
 on the device. You browse and play patches, and use the performance controls
 and macros provided on the Play page.
+
+Source code and updates: https://github.com/intelliriffer/DEE50-Plus-Public
+
+*Brought to you by: MockbaMod Devs.*
 
 ---
 

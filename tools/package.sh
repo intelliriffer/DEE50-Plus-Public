@@ -58,7 +58,11 @@ python3 -I "$MV/tools/release.py" \
     --extra plugin.json:plugin.json \
     --extra docs/user-manual.pdf:User-Manual.pdf \
     --extra packaging/ROMs:Content/ROMs \
+    --extra packaging/SOURCE.txt:SOURCE.txt \
     --user-data Content/ROMs \
+    --repo intelliriffer/DEE50-Plus-Public \
+    --license GPL-3.0-or-later \
+    --license-file LICENSE \
     -o "$OUT"
 
 # Keep the complete unpacked device folder beside the zip, as M-One+ does.

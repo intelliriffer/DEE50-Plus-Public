@@ -10,3 +10,8 @@ python3 tools/build_db_d50.py Content/Banks/D50 Content/d50+.db
 ```
 
 `Content/d50+.db` is generated locally and is not tracked in git.
+
+Source code and updates:
+https://github.com/intelliriffer/DEE50-Plus-Public
+
+Brought to you by: MockbaMod Devs.

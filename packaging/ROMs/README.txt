@@ -21,3 +21,8 @@ No ROM files are included with DEE-50+.
 
 DEE-50+ reads the PCM data from these ROM files and builds its internal
 working sample data at startup.
+
+Source code and updates:
+https://github.com/intelliriffer/DEE50-Plus-Public
+
+Brought to you by: MockbaMod Devs.
