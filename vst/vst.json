@@ -1,0 +1,40 @@
+{
+  "name": "D-50+",
+  "vendor": "MockbaMod",
+  "uid": "D50P",
+  "version": 1000,
+  "so": "d50+.so",
+  "params": "params.json",
+  "defines": {
+    "MODULE_SUBDIR": "\".\"",
+    "HAS_DISPLAY_REV": 1,
+    "PARAM_TEXT_MAX": 128
+  },
+  "build": {
+    "root": "..",
+    "sources": [
+      "src/d50/d50_plugin.cpp",
+      "src/d50/d50_engine.cpp",
+      "src/d50/d50_rom_decode.cpp",
+      "src/d5/d5_bridge.cpp",
+      "src/d5/d5_database.cpp",
+      "src/d50/d50_midi_in.cpp",
+      "vendor/rtmidi/RtMidi.cpp"
+    ],
+    "cflags": [
+      "-Iengine/d5/include",
+      "-Ibuild/d5gen",
+      "-Isrc",
+      "-Ivendor/mpc-vst-plugins/wrapper",
+      "-Ivendor/rtmidi"
+    ],
+    "libs": [
+      "-lm",
+      "-lpthread",
+      "-ldl",
+      "-lasound"
+    ]
+  },
+  "layout": "layout.conf",
+  "custom_skin": true
+}

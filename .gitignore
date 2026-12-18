@@ -1,0 +1,22 @@
+# Build/package output
+build/*
+!build/d5gen/
+build/d5gen/*
+!build/d5gen/d5_patch_data.h
+!build/d5gen/d5_pcm_table.h
+dist/
+dist64/
+build.txt
+*.log
+*.o
+*.so
+__pycache__/
+.DS_Store
+
+# User-supplied or generated runtime data
+Content/ROMs/*
+!Content/ROMs/README.md
+Content/Banks/D50/*
+!Content/Banks/D50/README.md
+Content/d50+.db
+Content/d5gen/

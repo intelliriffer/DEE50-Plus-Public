@@ -1,0 +1,1524 @@
+{
+  "name": "D-50+",
+  "params": [
+    {
+      "key": "patch",
+      "name": "Patch",
+      "display": "string",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "key": "prev",
+      "name": "Prev",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "momentary": true
+    },
+    {
+      "key": "next",
+      "name": "Next",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "momentary": true
+    },
+    {
+      "key": "volume",
+      "name": "Volume",
+      "min": 0,
+      "max": 100,
+      "default": 80,
+      "display": "int"
+    },
+    {
+      "key": "reverb",
+      "name": "Reverb",
+      "min": 0,
+      "max": 100,
+      "default": 100,
+      "display": "int"
+    },
+    {
+      "key": "chorus",
+      "name": "Chorus",
+      "min": 0,
+      "max": 100,
+      "default": 100,
+      "display": "int"
+    },
+    {
+      "key": "tone_balance",
+      "name": "Balance",
+      "min": 0,
+      "max": 100,
+      "default": 50,
+      "display": "int",
+      "dynamic_display": true
+    },
+    {
+      "key": "reverb_type",
+      "name": "Reverb Type",
+      "min": 0,
+      "max": 31,
+      "default": 0,
+      "display": "int"
+    },
+    {
+      "key": "chorus_type",
+      "name": "Chorus Type",
+      "min": 0,
+      "max": 7,
+      "default": 0,
+      "display": "int"
+    },
+    {
+      "key": "chorus_rate",
+      "name": "Chorus Rate",
+      "min": 0,
+      "max": 100,
+      "default": 35,
+      "display": "int"
+    },
+    {
+      "key": "chorus_depth",
+      "name": "Chorus Depth",
+      "min": 0,
+      "max": 100,
+      "default": 50,
+      "display": "int"
+    },
+    {
+      "key": "name",
+      "name": "Sound",
+      "display": "string",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "key": "number",
+      "name": "Number",
+      "display": "string",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "key": "sound",
+      "name": "Sound Select",
+      "min": 1,
+      "max": 13611,
+      "default": 1,
+      "display": "int",
+      "dynamic_display": true,
+      "live": true,
+      "nudge_pct": 10
+    },
+    {
+      "key": "bank_sound",
+      "name": "Bank Sound",
+      "min": 0,
+      "max": 63,
+      "default": 0,
+      "display": "int",
+      "dynamic_display": true,
+      "live": true,
+      "nudge_pct": 10
+    },
+    {
+      "key": "record_sound",
+      "name": "Record Sound",
+      "min": 0,
+      "max": 13611,
+      "default": 0,
+      "display": "int",
+      "dynamic_display": true,
+      "live": true,
+      "nudge_pct": 10
+    },
+    {
+      "key": "cutoff",
+      "name": "Cutoff",
+      "min": -50,
+      "max": 50,
+      "default": 0,
+      "display": "int",
+      "dynamic_display": true
+    },
+    {
+      "key": "eg_int",
+      "name": "Filter EG",
+      "min": -50,
+      "max": 50,
+      "default": 0,
+      "display": "int",
+      "dynamic_display": true
+    },
+    {
+      "key": "attack",
+      "name": "Attack",
+      "min": -50,
+      "max": 50,
+      "default": 0,
+      "display": "int",
+      "dynamic_display": true
+    },
+    {
+      "key": "decay",
+      "name": "Decay",
+      "min": -50,
+      "max": 50,
+      "default": 0,
+      "display": "int",
+      "dynamic_display": true
+    },
+    {
+      "key": "sustain",
+      "name": "Sustain",
+      "min": -50,
+      "max": 50,
+      "default": 0,
+      "display": "int",
+      "dynamic_display": true
+    },
+    {
+      "key": "release",
+      "name": "Release",
+      "min": -50,
+      "max": 50,
+      "default": 0,
+      "display": "int",
+      "dynamic_display": true
+    },
+    {
+      "key": "resonance",
+      "name": "Resonance",
+      "min": -50,
+      "max": 50,
+      "default": 0,
+      "display": "int",
+      "dynamic_display": true
+    },
+    {
+      "key": "fx",
+      "name": "Effects",
+      "default": "On",
+      "options": [
+        "Off",
+        "On"
+      ]
+    },
+    {
+      "key": "mod",
+      "name": "Mod Wheel",
+      "min": 0,
+      "max": 127,
+      "default": 0,
+      "display": "int",
+      "dynamic_display": true
+    },
+    {
+      "key": "reset_load",
+      "name": "Reset Load",
+      "default": 0,
+      "options": [
+        "Off",
+        "On"
+      ]
+    },
+    {
+      "key": "reset",
+      "name": "Reset Macros",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "momentary": true,
+      "report": true
+    },
+    {
+      "key": "db_cat_slot_1",
+      "name": "Category 1",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_2",
+      "name": "Category 2",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_3",
+      "name": "Category 3",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_4",
+      "name": "Category 4",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_5",
+      "name": "Category 5",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_6",
+      "name": "Category 6",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_7",
+      "name": "Category 7",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_8",
+      "name": "Category 8",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_9",
+      "name": "Category 9",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_10",
+      "name": "Category 10",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_11",
+      "name": "Category 11",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_12",
+      "name": "Category 12",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_13",
+      "name": "Category 13",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_14",
+      "name": "Category 14",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_15",
+      "name": "Category 15",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_slot_16",
+      "name": "Category 16",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_1",
+      "name": "Patch 1",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_2",
+      "name": "Patch 2",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_3",
+      "name": "Patch 3",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_4",
+      "name": "Patch 4",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_5",
+      "name": "Patch 5",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_6",
+      "name": "Patch 6",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_7",
+      "name": "Patch 7",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_8",
+      "name": "Patch 8",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_9",
+      "name": "Patch 9",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_10",
+      "name": "Patch 10",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_11",
+      "name": "Patch 11",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_12",
+      "name": "Patch 12",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_13",
+      "name": "Patch 13",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_14",
+      "name": "Patch 14",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_15",
+      "name": "Patch 15",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_16",
+      "name": "Patch 16",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_17",
+      "name": "Patch 17",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_18",
+      "name": "Patch 18",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_19",
+      "name": "Patch 19",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_20",
+      "name": "Patch 20",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_21",
+      "name": "Patch 21",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_22",
+      "name": "Patch 22",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_23",
+      "name": "Patch 23",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_24",
+      "name": "Patch 24",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_25",
+      "name": "Patch 25",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_26",
+      "name": "Patch 26",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_27",
+      "name": "Patch 27",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_28",
+      "name": "Patch 28",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_29",
+      "name": "Patch 29",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_30",
+      "name": "Patch 30",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_31",
+      "name": "Patch 31",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_32",
+      "name": "Patch 32",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_33",
+      "name": "Patch 33",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_34",
+      "name": "Patch 34",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_35",
+      "name": "Patch 35",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_36",
+      "name": "Patch 36",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_37",
+      "name": "Patch 37",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_38",
+      "name": "Patch 38",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_39",
+      "name": "Patch 39",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_40",
+      "name": "Patch 40",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_41",
+      "name": "Patch 41",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_42",
+      "name": "Patch 42",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_43",
+      "name": "Patch 43",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_44",
+      "name": "Patch 44",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_45",
+      "name": "Patch 45",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_46",
+      "name": "Patch 46",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_47",
+      "name": "Patch 47",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_patch_slot_48",
+      "name": "Patch 48",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_cat_prev",
+      "name": "Category Prev",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "momentary": true,
+      "mirror": "db_cat_page"
+    },
+    {
+      "key": "db_cat_next",
+      "name": "Category Next",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "momentary": true,
+      "mirror": "db_cat_page"
+    },
+    {
+      "key": "db_patch_prev",
+      "name": "Patch Prev",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "momentary": true,
+      "mirror": "db_patch_page"
+    },
+    {
+      "key": "db_patch_next",
+      "name": "Patch Next",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "momentary": true,
+      "mirror": "db_patch_page"
+    },
+    {
+      "key": "db_cat_page",
+      "name": "Category Page",
+      "min": 1,
+      "max": 16,
+      "default": 1,
+      "display": "int",
+      "dynamic_display": true,
+      "automation": false
+    },
+    {
+      "key": "db_patch_page",
+      "name": "Patch Page",
+      "min": 1,
+      "max": 400,
+      "default": 1,
+      "display": "int",
+      "dynamic_display": true,
+      "automation": false
+    },
+    {
+      "key": "voice_steal",
+      "name": "Voice Steal",
+      "default": 0,
+      "options": [
+        "Off",
+        "On"
+      ]
+    },
+    {
+      "key": "db_name",
+      "name": "Selected",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_info",
+      "name": "Showing",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_addr",
+      "name": "Address",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_random",
+      "name": "Random",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": null,
+      "momentary": true
+    },
+    {
+      "key": "db_fav",
+      "name": "Favourite",
+      "default": 0,
+      "options": [
+        "OFF",
+        "ON"
+      ],
+      "report": true,
+      "automation": false
+    },
+    {
+      "key": "db_keyboard",
+      "name": "Keyboard",
+      "default": 0,
+      "options": [
+        "Closed",
+        "Open"
+      ],
+      "report": true,
+      "automation": false
+    },
+    {
+      "key": "db_query",
+      "name": "Search Query",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "db_kbd_bg",
+      "name": "Keyboard Background",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "key": "db_browse_mode",
+      "name": "Browse",
+      "default": 0,
+      "options": [
+        "Categories",
+        "Search"
+      ],
+      "report": true,
+      "mirror": "db_cat_page",
+      "automation": false
+    },
+    {
+      "key": "db_type_filter",
+      "name": "Type",
+      "default": 0,
+      "options": [
+        "A",
+        "P",
+        "C"
+      ],
+      "report": true,
+      "automation": false
+    },
+    {
+      "key": "db_nav",
+      "name": "DB Nav",
+      "min": 0,
+      "max": 99,
+      "default": 50,
+      "display": "int",
+      "report": true,
+      "automation": false
+    },
+    {
+      "key": "db_key_1",
+      "name": "DB Key 1",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_2",
+      "name": "DB Key 2",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_3",
+      "name": "DB Key 3",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_4",
+      "name": "DB Key 4",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_5",
+      "name": "DB Key 5",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_6",
+      "name": "DB Key 6",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_7",
+      "name": "DB Key 7",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_8",
+      "name": "DB Key 8",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_9",
+      "name": "DB Key 9",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_10",
+      "name": "DB Key 10",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_11",
+      "name": "DB Key 11",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_12",
+      "name": "DB Key 12",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_13",
+      "name": "DB Key 13",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_14",
+      "name": "DB Key 14",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_15",
+      "name": "DB Key 15",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_16",
+      "name": "DB Key 16",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_17",
+      "name": "DB Key 17",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_18",
+      "name": "DB Key 18",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_19",
+      "name": "DB Key 19",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_20",
+      "name": "DB Key 20",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_21",
+      "name": "DB Key 21",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_22",
+      "name": "DB Key 22",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_23",
+      "name": "DB Key 23",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_24",
+      "name": "DB Key 24",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_25",
+      "name": "DB Key 25",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_26",
+      "name": "DB Key 26",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_27",
+      "name": "DB Key 27",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_28",
+      "name": "DB Key 28",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_29",
+      "name": "DB Key 29",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_30",
+      "name": "DB Key 30",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_31",
+      "name": "DB Key 31",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_32",
+      "name": "DB Key 32",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_33",
+      "name": "DB Key 33",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_34",
+      "name": "DB Key 34",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_35",
+      "name": "DB Key 35",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_36",
+      "name": "DB Key 36",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_37",
+      "name": "DB Key 37",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_38",
+      "name": "DB Key 38",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_39",
+      "name": "DB Key 39",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_40",
+      "name": "DB Key 40",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_41",
+      "name": "DB Key 41",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_42",
+      "name": "DB Key 42",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_43",
+      "name": "DB Key 43",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_44",
+      "name": "DB Key 44",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "db_key_45",
+      "name": "DB Key 45",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "report": true,
+      "momentary": true
+    },
+    {
+      "key": "export_favs",
+      "name": "Export Favorites",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "momentary": true,
+      "report": true
+    },
+    {
+      "key": "eq_treble",
+      "name": "Treble",
+      "min": 0,
+      "max": 100,
+      "default": 50,
+      "display": "int",
+      "dynamic_display": true,
+      "unit": "dB"
+    },
+    {
+      "key": "eq_bass",
+      "name": "Bass",
+      "min": 0,
+      "max": 100,
+      "default": 50,
+      "display": "int",
+      "dynamic_display": true,
+      "unit": "dB"
+    },
+    {
+      "key": "eq_output",
+      "name": "Gain",
+      "min": 0,
+      "max": 100,
+      "default": 50,
+      "display": "int",
+      "dynamic_display": true,
+      "unit": "dB"
+    },
+    {
+      "key": "eq_on",
+      "name": "EQ",
+      "default": 0,
+      "options": [
+        "Off",
+        "On"
+      ]
+    },
+    {
+      "key": "clip",
+      "name": "Clip",
+      "default": 0,
+      "options": [
+        "Off",
+        "On"
+      ],
+      "dynamic_display": true,
+      "report": true,
+      "automation": false,
+      "momentary": true,
+      "hold_ms": 150
+    },
+    {
+      "key": "limiter",
+      "name": "Limiter",
+      "default": 1,
+      "options": [
+        "Off",
+        "On"
+      ]
+    },
+    {
+      "key": "aftertouch",
+      "name": "Aftertouch",
+      "min": 0,
+      "max": 100,
+      "default": 100,
+      "display": "int",
+      "dynamic_display": true
+    },
+    {
+      "key": "build",
+      "name": "Build",
+      "min": 0,
+      "max": 0,
+      "default": 0,
+      "display": "string",
+      "automation": false
+    },
+    {
+      "key": "prev_page",
+      "name": "Page Prev",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "momentary": true,
+      "mirror": "db_patch_page"
+    },
+    {
+      "key": "next_page",
+      "name": "Page Next",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "momentary": true,
+      "mirror": "db_patch_page"
+    },
+    {
+      "key": "midi_ch",
+      "name": "MIDI Ch",
+      "default": "All",
+      "options": [
+        "All",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    }
+  ]
+}
